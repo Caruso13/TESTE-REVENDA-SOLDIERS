@@ -1,0 +1,582 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Soldiers | Vitrine de suplementos</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #101010;
+            color: #fff;
+            font: 16px Arial, sans-serif;
+        }
+
+        header, main, footer {
+            padding: 24px max(5%, calc((100% - 1200px) / 2));
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #333;
+        }
+
+        b.logo {
+            font-size: 25px;
+            letter-spacing: 3px;
+        }
+
+        small {
+            color: #bbb;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* BANNER PRINCIPAL */
+
+        .hero {
+            padding: 70px 0;
+            background: radial-gradient(
+                ellipse at 85% 50%,
+                #514719,
+                transparent 55%
+            );
+        }
+
+        h1 {
+            font-size: clamp(42px, 7vw, 86px);
+            line-height: .95;
+            margin: 15px 0;
+            max-width: 800px;
+        }
+
+        em {
+            color: #f5d328;
+            font-style: normal;
+        }
+
+        p {
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        .cta, button {
+            background: #f5d328;
+            color: #111;
+            border: 0;
+            padding: 15px 22px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        /* FAIXA DE BENEFÍCIOS */
+
+        .strip {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            padding: 20px 0;
+            border-block: 1px solid #333;
+            color: #ddd;
+        }
+
+        /* CARROSSEL DE PRODUTOS */
+
+        .rail {
+            display: flex;
+            overflow: auto;
+            scroll-snap-type: x mandatory;
+            gap: 16px;
+            padding: 12px 0 25px;
+        }
+
+        .tile {
+            flex: 0 0 min(290px, 80vw);
+            background: #1d1d1d;
+            border: 1px solid #333;
+            border-radius: 12px;
+            padding: 20px;
+            scroll-snap-align: start;
+        }
+
+        .pack {
+            height: 210px;
+            display: grid;
+            place-items: center;
+            background: radial-gradient(#494949, #1d1d1d);
+            border-radius: 8px;
+        }
+
+        /* EMBALAGENS ILUSTRATIVAS */
+
+        .jar {
+            width: 120px;
+            height: 145px;
+            background: linear-gradient(
+                90deg,
+                #111,
+                #444,
+                #111
+            );
+            border-radius: 12px 12px 20px 20px;
+            box-shadow: 10px 15px 25px #0008;
+            position: relative;
+            text-align: center;
+            padding-top: 45px;
+            font-weight: 900;
+            font-size: 17px;
+        }
+
+        .jar:before {
+            content: '';
+            position: absolute;
+            top: -12px;
+            left: 0;
+            width: 100%;
+            height: 25px;
+            background: repeating-linear-gradient(
+                90deg,
+                #222 0 4px,
+                #444 4px 6px
+            );
+            border-radius: 7px;
+        }
+
+        .jar span {
+            display: block;
+            color: #f5d328;
+            font-size: 12px;
+            margin: 10px;
+        }
+
+        /* BOTÕES DOS MARKETPLACES */
+
+        .buy {
+            display: block;
+            text-align: center;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 5px;
+            color: #111;
+            font-weight: bold;
+        }
+
+        .ml {
+            background: #ffe600;
+        }
+
+        .sh {
+            background: #ee4d2d;
+            color: white;
+        }
+
+        /* DESCRIÇÃO DOS PRODUTOS */
+
+        .detail {
+            padding: 28px 0;
+            border-bottom: 1px solid #333;
+            max-width: 850px;
+        }
+
+        /* PERGUNTAS FREQUENTES */
+
+        details {
+            padding: 16px 0;
+            border-bottom: 1px solid #333;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #191919;
+        }
+
+        nav {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .controls {
+            display: flex;
+            gap: 8px;
+            justify-content: flex-end;
+        }
+
+        .note {
+            font-size: 12px;
+            color: #aaa;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header>
+
+        <div>
+
+            <b class="logo">
+                SOLDIERS<span style="color:#f5d328">.</span>
+            </b>
+
+            <br>
+
+            <small>
+                Vitrine independente • demonstração
+            </small>
+
+        </div>
+
+        <nav>
+            <a href="#produtos">Produtos</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- BANNER PRINCIPAL -->
+
+        <section class="hero">
+
+            <small>
+                SUPLEMENTAÇÃO • ROTINA • PERFORMANCE
+            </small>
+
+            <h1>
+                DISCIPLINA.<br>
+                FORÇA.<br>
+                <em>EVOLUÇÃO.</em>
+            </h1>
+
+            <p>
+                Conheça suplementos Soldiers Nutrition
+                e escolha onde comprar.
+            </p>
+
+            <a class="cta" href="#produtos">
+                Explorar produtos ↓
+            </a>
+
+        </section>
+
+        <!-- BENEFÍCIOS DA COMPRA -->
+
+        <div class="strip">
+
+            <span>
+                ✓ Compra nos marketplaces
+            </span>
+
+            <span>
+                ✓ Pagamento na plataforma escolhida
+            </span>
+
+            <span>
+                ✓ Acompanhe seu pedido pela plataforma
+            </span>
+
+        </div>
+
+        <!-- CARROSSEL -->
+
+        <h2 id="produtos">
+            Encontre seu suplemento
+        </h2>
+
+        <div class="controls">
+
+            <button
+                onclick="rail.scrollBy({
+                    left: -310,
+                    behavior: 'smooth'
+                })"
+                aria-label="Anterior">
+                ←
+            </button>
+
+            <button
+                onclick="rail.scrollBy({
+                    left: 310,
+                    behavior: 'smooth'
+                })"
+                aria-label="Próximo">
+                →
+            </button>
+
+        </div>
+
+        <div class="rail" id="rail"></div>
+
+        <p class="note">
+            Embalagens ilustrativas, não são fotografias oficiais.
+            Links de demonstração levam à busca dos marketplaces,
+            não a uma loja própria.
+        </p>
+
+        <!-- INFORMAÇÕES DOS PRODUTOS -->
+
+        <h2>
+            Conheça cada produto
+        </h2>
+
+        <div id="details"></div>
+
+        <!-- SEGURANÇA NA COMPRA -->
+
+        <section class="detail">
+
+            <h2>
+                Compre com segurança
+            </h2>
+
+            <p>
+                Escolha Mercado Livre ou Shopee para finalizar
+                a compra. Pagamento, entrega, devolução e
+                atendimento seguem as condições da plataforma
+                e do vendedor.
+            </p>
+
+            <a
+                class="buy ml"
+                href="https://www.mercadolivre.com.br/"
+                target="_blank"
+                rel="noopener">
+
+                Mercado Livre — demonstração
+
+            </a>
+
+            <a
+                class="buy sh"
+                href="https://shopee.com.br/"
+                target="_blank"
+                rel="noopener">
+
+                Shopee — demonstração
+
+            </a>
+
+        </section>
+
+        <!-- PERGUNTAS FREQUENTES -->
+
+        <h2>
+            Perguntas frequentes
+        </h2>
+
+        <details>
+
+            <summary>
+                Onde faço o pagamento?
+            </summary>
+
+            <p>
+                Diretamente no marketplace escolhido.
+                Esta vitrine não recebe pagamentos.
+            </p>
+
+        </details>
+
+        <details>
+
+            <summary>
+                Como consultar preço e frete?
+            </summary>
+
+            <p>
+                Consulte o anúncio antes de finalizar a compra.
+            </p>
+
+        </details>
+
+        <details>
+
+            <summary>
+                Como utilizar os suplementos?
+            </summary>
+
+            <p>
+                Siga as orientações do rótulo e de
+                um profissional de saúde.
+            </p>
+
+        </details>
+
+    </main>
+
+    <!-- RODAPÉ -->
+
+    <footer>
+
+        <b>
+            Vitrine independente de suplementos
+        </b>
+
+        <p>
+            Protótipo não oficial. Não implica parceria formal
+            com as marcas ou plataformas mencionadas.
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // CATÁLOGO DE PRODUTOS
+
+        const products = [
+
+            [
+                'Creatina Monohidratada',
+                'CREATINA',
+                'Auxilia no desempenho em exercícios repetidos de curta duração e alta intensidade.'
+            ],
+
+            [
+                'Whey Protein',
+                'WHEY',
+                'Uma opção prática para complementar a ingestão diária de proteínas.'
+            ],
+
+            [
+                'Glutamina',
+                'GLUTAMINA',
+                'Aminoácido para suplementação alimentar, conforme as orientações do rótulo.'
+            ],
+
+            [
+                'Beta-Alanina',
+                'BETA ALANINA',
+                'Suplemento de aminoácido voltado à rotina esportiva.'
+            ],
+
+            [
+                'Cafeína',
+                'CAFEÍNA',
+                'Estimulante que pode auxiliar no estado de alerta. Observe as contraindicações e o consumo total de cafeína.'
+            ]
+
+        ];
+
+
+        // LINKS DOS MARKETPLACES
+
+        function links(n) {
+
+            let q = encodeURIComponent('Soldiers ' + n);
+
+            return `
+
+                <a
+                    class="buy ml"
+                    target="_blank"
+                    rel="noopener"
+                    href="https://lista.mercadolivre.com.br/${q}">
+
+                    Comprar no Mercado Livre ↗
+
+                </a>
+
+                <a
+                    class="buy sh"
+                    target="_blank"
+                    rel="noopener"
+                    href="https://shopee.com.br/search?keyword=${q}">
+
+                    Comprar na Shopee ↗
+
+                </a>
+
+            `;
+
+        }
+
+
+        // GERAR CARROSSEL AUTOMATICAMENTE
+
+        document.getElementById('rail').innerHTML =
+            products.map(([n, s, d], i) => `
+
+                <article class="tile">
+
+                    <div class="pack">
+
+                        <div class="jar">
+
+                            SOLDIERS
+
+                            <span>${s}</span>
+
+                        </div>
+
+                    </div>
+
+                    <h3>${n}</h3>
+
+                    <p>${d}</p>
+
+                    <a href="#p${i}">
+                        Saiba mais ↓
+                    </a>
+
+                    ${links(n)}
+
+                </article>
+
+            `).join('');
+
+
+        // GERAR DESCRIÇÕES DOS PRODUTOS
+
+        document.getElementById('details').innerHTML =
+            products.map(([n, s, d], i) => `
+
+                <article class="detail" id="p${i}">
+
+                    <h3>${n}</h3>
+
+                    <p>${d}</p>
+
+                    <p>
+                        Confira composição, quantidade,
+                        disponibilidade e instruções de
+                        uso no anúncio.
+                    </p>
+
+                    ${links(n)}
+
+                </article>
+
+            `).join('');
+
+    </script>
+
+</body>
+
+</html>
